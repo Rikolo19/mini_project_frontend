@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sankou - Information Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#667eea",
+              secondary: "#764ba2",
+              ink: "#333333",
+              light: "#f8f9fa",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans text-ink leading-relaxed">
+    <!-- Navigation -->
+    <nav
+      id="home"
+      class="bg-white shadow-[0_2px_10px_rgba(0,0,0,0.1)] sticky top-0 z-[100]"
+    >
+      <div
+        class="max-w-[1200px] mx-auto px-5 flex justify-between items-center py-4"
+      >
+        <div class="text-[1.8rem] font-bold text-primary">Sankou</div>
+        <ul class="flex gap-4 md:gap-8 list-none">
+          <li>
+            <a
+              href="#home"
+              class="text-ink no-underline transition-colors duration-300 hover:text-primary"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="#about"
+              class="text-ink no-underline transition-colors duration-300 hover:text-primary"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="#services"
+              class="text-ink no-underline transition-colors duration-300 hover:text-primary"
+              >Services</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="text-ink no-underline transition-colors duration-300 hover:text-primary"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="bg-gradient-to-br from-primary to-secondary text-white py-[100px] px-5 text-center"
+    >
+      <div class="max-w-[1200px] mx-auto px-5">
+        <h1 class="text-[2rem] md:text-5xl mb-4">Welcome to Sankou</h1>
+        <p class="text-base md:text-[1.3rem] mb-8">
+          Your source for quality information and insights
+        </p>
+        <button
+          class="bg-white text-primary px-[30px] py-3 rounded-[5px] text-base font-bold cursor-pointer transition-transform duration-300 hover:scale-105"
+        >
+          Get Started
+        </button>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-5 bg-light">
+      <div class="max-w-[1200px] mx-auto px-5">
+        <h2 class="text-[2.5rem] mb-8 text-center text-primary">About Us</h2>
+        <p class="text-center text-[1.1rem] mb-12 max-w-[600px] mx-auto">
+          We provide reliable, well-researched information on various topics to
+          help you stay informed and make better decisions.
+        </p>
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-8">
+          <div
+            class="bg-white p-8 rounded-[10px] text-center shadow-[0_5px_15px_rgba(0,0,0,0.1)] transition-transform duration-300 hover:-translate-y-[5px]"
+          >
+            <h3 class="mb-4 text-secondary">Quality Content</h3>
+            <p>Carefully curated information from trusted sources</p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-[10px] text-center shadow-[0_5px_15px_rgba(0,0,0,0.1)] transition-transform duration-300 hover:-translate-y-[5px]"
+          >
+            <h3 class="mb-4 text-secondary">Always Updated</h3>
+            <p>Latest information and insights delivered regularly</p>
+          </div>
+          <div
+            class="bg-white p-8 rounded-[10px] text-center shadow-[0_5px_15px_rgba(0,0,0,0.1)] transition-transform duration-300 hover:-translate-y-[5px]"
+          >
+            <h3 class="mb-4 text-secondary">Expert Knowledge</h3>
+            <p>Written by professionals in their respective fields</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-5">
+      <div class="max-w-[1200px] mx-auto px-5">
+        <h2 class="text-[2.5rem] mb-8 text-center text-primary">
+          Our Services
+        </h2>
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-8">
+          <div
+            class="bg-light p-8 rounded-[10px] border-l-[5px] border-primary transition-shadow duration-300 hover:shadow-[0_5px_20px_rgba(102,126,234,0.2)]"
+          >
+            <h3 class="text-primary mb-4">Research</h3>
+            <p>In-depth research and analysis on topics of interest</p>
+          </div>
+          <div
+            class="bg-light p-8 rounded-[10px] border-l-[5px] border-primary transition-shadow duration-300 hover:shadow-[0_5px_20px_rgba(102,126,234,0.2)]"
+          >
+            <h3 class="text-primary mb-4">Consultation</h3>
+            <p>Expert advice and guidance for your needs</p>
+          </div>
+          <div
+            class="bg-light p-8 rounded-[10px] border-l-[5px] border-primary transition-shadow duration-300 hover:shadow-[0_5px_20px_rgba(102,126,234,0.2)]"
+          >
+            <h3 class="text-primary mb-4">Reporting</h3>
+            <p>Comprehensive reports and case studies</p>
+          </div>
+          <div
+            class="bg-light p-8 rounded-[10px] border-l-[5px] border-primary transition-shadow duration-300 hover:shadow-[0_5px_20px_rgba(102,126,234,0.2)]"
+          >
+            <h3 class="text-primary mb-4">Support</h3>
+            <p>24/7 customer support and assistance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-5 bg-light">
+      <div class="max-w-[1200px] mx-auto px-5">
+        <h2 class="text-[2.5rem] mb-8 text-center text-primary">
+          Get In Touch
+        </h2>
+        <form class="max-w-[600px] mx-auto flex flex-col gap-6">
+          <input
+            type="text"
+            placeholder="Your Name"
+            required
+            class="p-3 border border-[#ddd] rounded-[5px] font-sans text-base focus:outline-none focus:border-primary focus:shadow-[0_0_5px_rgba(102,126,234,0.3)]"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            required
+            class="p-3 border border-[#ddd] rounded-[5px] font-sans text-base focus:outline-none focus:border-primary focus:shadow-[0_0_5px_rgba(102,126,234,0.3)]"
+          />
+          <textarea
+            placeholder="Your Message"
+            rows="5"
+            required
+            class="p-3 border border-[#ddd] rounded-[5px] font-sans text-base focus:outline-none focus:border-primary focus:shadow-[0_0_5px_rgba(102,126,234,0.3)]"
+          ></textarea>
+          <button
+            type="submit"
+            class="bg-gradient-to-br from-primary to-secondary text-white py-3 rounded-[5px] text-base font-bold cursor-pointer transition-transform duration-300 hover:scale-[1.02]"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#333] text-white py-8 px-5 text-center">
+      <div
+        class="max-w-[1200px] mx-auto px-5 flex flex-col md:flex-row justify-between items-center flex-wrap gap-4"
+      >
+        <p>&copy; 2026 Sankou. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a
+            href="#"
+            target="_blank"
+            class="text-white no-underline transition-colors duration-300 hover:text-primary"
+            >Twitter</a
+          >
+          <a
+            href="#"
+            target="_blank"
+            class="text-white no-underline transition-colors duration-300 hover:text-primary"
+            >Facebook</a
+          >
+          <a
+            href="#"
+            target="_blank"
+            class="text-white no-underline transition-colors duration-300 hover:text-primary"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
